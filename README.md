@@ -6,6 +6,8 @@
 
 A fast, single-page explorer for the complete Nobel Prize dataset. No frameworks, no build step, no API calls - everything runs in the browser and works fully offline after first load.
 
+[**Explore the Nobel laureates**](https://sahirvhora.github.io/nobel-explorer/)
+
 ## Features
 
 | Feature | Detail |
